@@ -1,0 +1,32 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "bao": "http://www.bioassayontology.org/bao#"
+  },
+  "columns": [
+    {
+      "name": "source_id",
+      "description": "Identifier from the original source (e.g., ChEMBL ID)",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string",
+      "dataType": "string"
+    },
+    {
+      "name": "pic50",
+      "description": "pIC50 value (negative log of the IC50 in Molar)",
+      "dataType": "float",
+      "measurementTechnique": "Electrophysiology"
+    },
+    {
+      "name": "used_as",
+      "description": "Usage in the original publication (e.g., Dev-set, Test-set)",
+      "dataType": "string"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "hERG Dataset",
+  "url": "https://zenodo.org/records/5807719/files/hERG_Dataset.csv?download=1",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "Zenodo",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Kardani, S., & Roy, K. (2021). Highly curated hERG dataset [Data set]. Zenodo. https://doi.org/10.5281/zenodo.5807719"
+}

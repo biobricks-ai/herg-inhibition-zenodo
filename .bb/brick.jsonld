@@ -1,0 +1,25 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "herg-inhibition-zenodo",
+  "description": "Highly curated hERG dataset of 8879 unique molecular compounds with corresponding potency values. Gathered from ChEMBL and PubChem databases.",
+  "keywords": ["hERG", "cardiotoxicity", "toxicology", "chemistry", "small molecules", "inhibitor", "blocker"],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateCreated": "2026-01-29",
+  "version": "1.0.0",
+  "creator": {"@type": "Organization", "name": "BioBricks.ai"},
+  "distribution": [{
+    "@type": "dcat:Distribution",
+    "name": "data.parquet",
+    "contentUrl": "brick/data.parquet",
+    "encodingFormat": "application/x-parquet"
+  }],
+  "measurementTechnique": "Electrophysiology",
+  "variableMeasured": ["hERG inhibition", "pIC50"]
+}
